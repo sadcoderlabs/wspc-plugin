@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wspc": {
+      "type": "http",
+      "url": "https://mcp.wspc.ai/mcp"
+    }
+  }
+}

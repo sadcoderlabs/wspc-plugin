@@ -1,0 +1,11 @@
+{
+  "name": "wspc",
+  "description": "Manage your todos, calendar, email, and organization through the wspc MCP server.",
+  "version": "1.0.0",
+  "author": {
+    "name": "sadcoderlabs"
+  },
+  "homepage": "https://wspc.ai",
+  "repository": "https://github.com/sadcoderlabs/wspc-plugin",
+  "license": "MIT"
+}
